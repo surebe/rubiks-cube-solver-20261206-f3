@@ -1,0 +1,6 @@
+This solver's cubie model and 18 moves follow the conventions of the
+competition kit's checker, itself ported from cubejs 1.3.2 (MIT,
+https://github.com/ldez/cubejs). The two-phase search is an independent
+implementation of Herbert Kociemba's two-phase algorithm. Upstream
+copyrights and licences remain with their respective authors; this
+entry's own code is released under the MIT licence in LICENSE.
